@@ -28,7 +28,22 @@ https://github.com/tmdojo/DRV2667
 
 Arduino Zero互換でDRV2677とSDカードを載せた特性ボード。単体でSDカードに入れたwavファイルを再生することもできるし、外部音声入力につなぐこともできる。
 
+## デフォルトで書いてあるスケッチについて
+
+デフォルトでは
+https://github.com/tmdojo/MESH_PZT_Analog_SD/blob/master/MESH_PZT_Analog_SD.ino
+
+が書き込まれています。
+
+SDカードが刺さっていれば、test.wavファイルを再生し続ける。
+SDカードが刺さっていなければ、3.5mmジャックから音声を入れれば振動する。
+
 ## SDカードのwavファイル再生
 
+test.wavファイルを好きな音声ファイルに入れ替えれば、それを再生し続けます。
 
+AudioZeroライブラリを使用して再生しています。
+https://www.arduino.cc/en/Tutorial/SimpleAudioPlayerZero
+
+test.wavファイルを作る際は、サンプリングレート 88.2kHz、モノラルの8-bit unsigned PCMにしてください。
 
