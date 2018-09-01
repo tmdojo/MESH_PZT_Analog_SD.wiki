@@ -21,8 +21,22 @@ http://www.ti.com/tool/DRV2667EVM-CT
 
 ## DRV2677のモジュール
 https://www.tindie.com/products/Fyberlabs/piezo-haptic-flex-module/
+
+https://github.com/FyberLabs/FlexModule/tree/master/haptic/Piezo/DRV2667
+
+回路図
+
+https://github.com/FyberLabs/FlexModule/blob/master/haptic/Piezo/DRV2667/pictures/schem.jpg
+
+レイアウト
+
+https://github.com/FyberLabs/FlexModule/blob/master/haptic/Piezo/DRV2667/pictures/com.jpg
+
 Arduinoライブラリあります。
+
 https://github.com/tmdojo/DRV2667
+
+デフォルトではI2Cのプルアップ抵抗が接続されていません。ボード上のジャンパ2箇所をハンダを盛ってショートさせてください。
 
 # MESH_PZTボードの情報
 
